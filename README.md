@@ -13,3 +13,7 @@ You can play multiple games at once with only one installation, as the Archipela
 
 The exception is an exact copy of the same multiworld (same multiword seed, and same slot seed), as they will conflict their save files.
 Even then, the game state is almost entirely decided dynamically, from the server, so a conflicting save file should not cause problems
+
+# How to host a multiworld game
+
+Follow the guide on the [Archipelago Website](https://archipelago.gg/tutorial/Archipelago/setup/en), and use the `apworld` file available on [The Releases Page](https://github.com/agilbert1412/Archipelagarten/releases)
